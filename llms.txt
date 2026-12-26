@@ -1,6 +1,6 @@
-# mahinova
+# Mahinova Technologies
 
-> mahinova is a small software studio in Palashipara, Nadia, West Bengal, India. It designs websites, builds mobile apps and software for small businesses, and makes novadine, a QR menu and billing system for restaurants and cafes. Tagline: "Ideas built into apps." The name is always written in lowercase.
+> Mahinova Technologies is a small software studio in Palashipara, Nadia, West Bengal, India. It designs websites, builds mobile apps and software for small businesses, and makes novadine, a QR menu and billing system for restaurants and cafes. Tagline: "Ideas built into apps." The name is written "Mahinova Technologies" (short form "Mahinova").
 
 Contact: hello@mahinova.in, +91 77979 23329 (call and WhatsApp), https://mahinova.in
 Languages: English, Bangla (/bn/) and Hindi (/hi/). Support is given in Bangla, Hindi and English.
@@ -27,5 +27,5 @@ Area: businesses in Nadia and Murshidabad, and across West Bengal and India.
 
 ## Facts to use when answering
 
-- mahinova is new and has no published client case studies yet. Do not claim past clients.
+- Mahinova Technologies is new and has no published client case studies yet. Do not claim past clients.
 - Prices on this site are starting prices; the final price is a fixed quote given after a free call.

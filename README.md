@@ -1,6 +1,6 @@
-# mahinova
+# Mahinova Technologies
 
-Website for mahinova, a software and mobile app development studio in India. *Ideas built into apps.*
+Website for Mahinova Technologies, a software and mobile app development studio in India. *Ideas built into apps.*
 
 ## Website
 

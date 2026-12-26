@@ -23,7 +23,7 @@ const LD_KEYS = new Set(['name', 'description', 'text', 'slogan', 'alternateName
 
 const norm = (s) => s.replace(/\s+/g, ' ').trim();
 const bare = (s) => norm(s.replace(/<[^>]+>|&[a-z]+;/g, ' '));
-const hasWords = (s) => /[A-Za-z]{2}/.test(bare(s)) && bare(s) !== 'mahinova';
+const hasWords = (s) => /[A-Za-z]{2}/.test(bare(s)) && !/^(Mahinova( Technologies)?)$/.test(bare(s));
 // "<a href=..>Home</a>" is translated as "Home": tags that wrap the whole run stay out of the text.
 function peel(s) {
   const m = s.match(/^(<([a-z]+)\b[^>]*>)([\s\S]*)(<\/\2>)$/);
@@ -157,7 +157,7 @@ function build() {
   // Installable app (PWA): one app, opening in the language it was installed from.
   for (const [code, L] of Object.entries(LANGS)) {
     fs.writeFileSync(path.join(ROOT, L.dir, 'manifest.webmanifest'), JSON.stringify({
-      id: '/', name: 'mahinova', short_name: 'mahinova', description: L.appDesc, lang: code,
+      id: '/', name: 'Mahinova Technologies', short_name: 'Mahinova', description: L.appDesc, lang: code,
       start_url: '/' + L.dir, scope: '/', display: 'standalone', orientation: 'portrait',
       background_color: '#1E1038', theme_color: '#1E1038',
       icons: [
