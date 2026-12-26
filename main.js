@@ -14,7 +14,7 @@ window.addEventListener('beforeinstallprompt', function (e) {
   var icon = document.querySelector('link[rel="apple-touch-icon"]').href.replace('icon-512', 'icon-192');
   var bar = document.createElement('div');
   bar.className = 'install-bar';
-  bar.innerHTML = '<img src="' + icon + '" alt="" width="40" height="40"><strong>mahinova</strong>' +
+  bar.innerHTML = '<img src="' + icon + '" alt="" width="40" height="40"><strong>Mahinova Technologies</strong>' +
     '<button type="button" class="install-go">' + label + '</button><button type="button" class="install-x" aria-label="Close">✕</button>';
   bar.querySelector('.install-go').addEventListener('click', function () {
     e.prompt();
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function buildMessage() {
     var data = new FormData(form);
-    var lines = ['Hi mahinova, I have a project enquiry.', ''];
+    var lines = ['Hi Mahinova Technologies, I have a project enquiry.', ''];
     lines.push('Name: ' + data.get('name'));
     if (data.get('phone')) lines.push('Phone: ' + data.get('phone'));
     lines.push('Project: ' + data.get('project'));
